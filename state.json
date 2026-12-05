@@ -1,5 +1,5 @@
 {
-  "last_summary_date": "2026-12-04",
+  "last_summary_date": "2026-12-05",
   "notified_events": {},
   "sent_messages": [
     {
@@ -8,8 +8,8 @@
       "delete_after_hours": 120
     },
     {
-      "id": "1578348310492749825",
-      "posted_at": "2026-12-04T10:52:41.371210+01:00"
+      "id": "1578697395385016331",
+      "posted_at": "2026-12-05T09:59:47.799476+01:00"
     }
   ],
   "last_week_summary_date": "2026-11-30"
