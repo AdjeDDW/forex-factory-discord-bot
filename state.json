@@ -1,8 +1,6 @@
 {
   "last_summary_date": "2026-12-30",
-  "notified_events": {
-    "AUD|Bank Holiday|2026-12-27T16:00:00-05:00": "2026-12-27T21:40:19.303484+01:00"
-  },
+  "notified_events": {},
   "sent_messages": [
     {
       "id": "1586997671598760027",
